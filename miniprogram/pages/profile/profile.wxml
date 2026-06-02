@@ -1,0 +1,46 @@
+<view class="container">
+  <view class="card profile-hero">
+    <view class="profile-head">
+      <view class="avatar">{{initial}}</view>
+      <view>
+        <view class="name">{{nickname}}</view>
+        <view class="muted">{{membershipText}} · 成长档案</view>
+      </view>
+    </view>
+    <button class="ghost-button" bindtap="editName">设置昵称</button>
+  </view>
+
+  <view class="card stats-card">
+    <view class="section-title">月度报告预览</view>
+    <view class="stats-grid">
+      <view class="stat">
+        <view class="stat-num">{{emotionCount}}</view>
+        <view class="stat-label">情绪记录</view>
+      </view>
+      <view class="stat">
+        <view class="stat-num">{{chatCount}}</view>
+        <view class="stat-label">AI对话</view>
+      </view>
+      <view class="stat">
+        <view class="stat-num">{{mapProgress}}</view>
+        <view class="stat-label">地图节点</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">会员方案</view>
+    <view wx:for="{{plans}}" wx:key="name" class="plan">
+      <view>
+        <view class="plan-name">{{item.name}}</view>
+        <view class="muted">{{item.desc}}</view>
+      </view>
+      <view class="plan-price">{{item.price}}</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">成长档案</view>
+    <view class="muted">系统会汇总你的情绪记录、人生选择、星象画像与AI对话，生成长期成长线索。</view>
+  </view>
+</view>

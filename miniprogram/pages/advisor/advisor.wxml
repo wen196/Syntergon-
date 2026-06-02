@@ -1,0 +1,19 @@
+<view class="chat-page">
+  <view class="container">
+    <view class="card advisor-hero">
+      <view class="section-title">AI成长顾问</view>
+      <view class="muted">24小时人生顾问，帮你拆解问题、看见原因、找到行动。</view>
+    </view>
+
+    <view class="chat-list">
+      <view wx:for="{{messages}}" wx:key="id" class="message {{item.role}}">
+        <view class="bubble">{{item.content}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="composer">
+    <input class="composer-input" placeholder="例如：我最近很焦虑" value="{{input}}" bindinput="onInput" confirm-type="send" bindconfirm="sendMessage" />
+    <button class="send-button" bindtap="sendMessage">发送</button>
+  </view>
+</view>

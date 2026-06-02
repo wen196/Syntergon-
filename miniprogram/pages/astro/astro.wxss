@@ -1,0 +1,33 @@
+.astro-hero {
+  background: radial-gradient(circle at top left, #ffe3f9, #fff 54%);
+}
+
+.field-label {
+  font-size: 28rpx;
+  font-weight: 700;
+  margin: 26rpx 0 14rpx;
+}
+
+.field-label:first-child {
+  margin-top: 0;
+}
+
+.picker {
+  background: #f8f6ff;
+  border: 2rpx solid #eee8ff;
+  border-radius: 24rpx;
+  color: #251f3f;
+  font-size: 28rpx;
+  padding: 24rpx;
+}
+
+.profile-card {
+  border: 2rpx solid #eee8ff;
+}
+
+.profile-text {
+  color: #332b55;
+  font-size: 28rpx;
+  line-height: 1.75;
+  margin: 8rpx 0 18rpx;
+}

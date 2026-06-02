@@ -1,0 +1,79 @@
+.profile-hero {
+  background: linear-gradient(135deg, #251f3f, #46328c);
+  color: #fff;
+}
+
+.profile-hero .muted {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.profile-head {
+  align-items: center;
+  display: flex;
+  gap: 24rpx;
+}
+
+.avatar {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+  display: flex;
+  font-size: 36rpx;
+  height: 104rpx;
+  justify-content: center;
+  width: 104rpx;
+}
+
+.name {
+  font-size: 38rpx;
+  font-weight: 900;
+  margin-bottom: 8rpx;
+}
+
+.stats-grid {
+  display: grid;
+  gap: 18rpx;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.stat {
+  background: #f8f6ff;
+  border-radius: 26rpx;
+  padding: 24rpx 12rpx;
+  text-align: center;
+}
+
+.stat-num {
+  color: #7b61ff;
+  font-size: 42rpx;
+  font-weight: 900;
+}
+
+.stat-label {
+  color: #8d86a8;
+  font-size: 24rpx;
+  margin-top: 6rpx;
+}
+
+.plan {
+  align-items: center;
+  background: #f8f6ff;
+  border-radius: 26rpx;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16rpx;
+  padding: 24rpx;
+}
+
+.plan-name {
+  font-size: 30rpx;
+  font-weight: 800;
+  margin-bottom: 8rpx;
+}
+
+.plan-price {
+  color: #7b61ff;
+  font-size: 28rpx;
+  font-weight: 900;
+  white-space: nowrap;
+}

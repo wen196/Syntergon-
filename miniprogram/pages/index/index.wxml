@@ -1,0 +1,49 @@
+<view class="hero">
+  <view class="container">
+    <view class="profile-row">
+      <view class="avatar">{{initial}}</view>
+      <view>
+        <view class="hello">{{nickname}}，欢迎回来</view>
+        <view class="muted">连续签到 {{checkinDays}} 天 · 看见自己</view>
+      </view>
+    </view>
+
+    <view class="energy-card">
+      <view class="card-label">今日能量卡</view>
+      <view class="keyword">{{energy.keyword}}</view>
+      <view class="reminder">{{energy.reminder}}</view>
+    </view>
+  </view>
+</view>
+
+<view class="container body-up">
+  <view class="card">
+    <view class="section-title">今日成长建议</view>
+    <view class="advice-item">💫 {{energy.sentence}}</view>
+    <view class="advice-item">🔎 {{energy.question}}</view>
+    <view class="advice-item">🌱 {{energy.action}}</view>
+  </view>
+
+  <view class="grid">
+    <view class="grid-item" bindtap="goEmotion">
+      <view class="grid-icon">🪞</view>
+      <view class="grid-title">今日状态</view>
+      <view class="grid-desc">快速觉察</view>
+    </view>
+    <view class="grid-item" bindtap="goEmotion">
+      <view class="grid-icon">🌊</view>
+      <view class="grid-title">情绪记录</view>
+      <view class="grid-desc">AI分析</view>
+    </view>
+    <view class="grid-item" bindtap="goMap">
+      <view class="grid-icon">🛤️</view>
+      <view class="grid-title">人生地图</view>
+      <view class="grid-desc">选择轨迹</view>
+    </view>
+    <view class="grid-item" bindtap="goProfile">
+      <view class="grid-icon">📊</view>
+      <view class="grid-title">月度报告</view>
+      <view class="grid-desc">成长复盘</view>
+    </view>
+  </view>
+</view>

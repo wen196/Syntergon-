@@ -1,0 +1,44 @@
+<view class="container">
+  <view class="card astro-hero">
+    <view class="section-title">星象分析</view>
+    <view class="muted">星座只是入口，目标是理解人格、优势与成长课题。</view>
+  </view>
+
+  <view class="card">
+    <view class="field-label">星座</view>
+    <picker mode="selector" range="{{signs}}" bindchange="onSignChange">
+      <view class="picker">{{form.sign || '请选择星座'}}</view>
+    </picker>
+
+    <view class="field-label">出生日期</view>
+    <picker mode="date" bindchange="onDateChange">
+      <view class="picker">{{form.birthDate || '请选择出生日期'}}</view>
+    </picker>
+
+    <view class="field-label">出生时间</view>
+    <picker mode="time" bindchange="onTimeChange">
+      <view class="picker">{{form.birthTime || '请选择出生时间'}}</view>
+    </picker>
+
+    <view class="field-label">出生地点</view>
+    <input class="input" placeholder="例如：上海" value="{{form.birthPlace}}" bindinput="onPlaceInput" />
+
+    <button class="primary-button" bindtap="generateProfile">生成本命盘成长分析</button>
+  </view>
+
+  <view wx:if="{{profile}}" class="card profile-card">
+    <view class="section-title">{{profile.title}}</view>
+    <view class="tag">人格</view>
+    <view class="profile-text">{{profile.personality}}</view>
+    <view class="tag">优势</view>
+    <view class="profile-text">{{profile.strengths}}</view>
+    <view class="tag">弱点</view>
+    <view class="profile-text">{{profile.weakness}}</view>
+    <view class="tag">成长课题</view>
+    <view class="profile-text">{{profile.lesson}}</view>
+    <view class="tag">感情模式</view>
+    <view class="profile-text">{{profile.love}}</view>
+    <view class="tag">财富模式</view>
+    <view class="profile-text">{{profile.wealth}}</view>
+  </view>
+</view>

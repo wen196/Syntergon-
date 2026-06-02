@@ -1,0 +1,72 @@
+.chat-page {
+  min-height: 100vh;
+  padding-bottom: 140rpx;
+}
+
+.advisor-hero {
+  background: linear-gradient(135deg, #fff, #eaf4ff);
+}
+
+.chat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22rpx;
+}
+
+.message {
+  display: flex;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.bubble {
+  border-radius: 30rpx;
+  font-size: 28rpx;
+  line-height: 1.7;
+  max-width: 76%;
+  padding: 24rpx 28rpx;
+}
+
+.assistant .bubble {
+  background: #ffffff;
+  color: #251f3f;
+}
+
+.user .bubble {
+  background: #7b61ff;
+  color: #ffffff;
+}
+
+.composer {
+  align-items: center;
+  background: #fff;
+  bottom: 0;
+  box-shadow: 0 -10rpx 36rpx rgba(75, 57, 143, 0.1);
+  box-sizing: border-box;
+  display: flex;
+  gap: 16rpx;
+  left: 0;
+  padding: 22rpx 28rpx calc(22rpx + env(safe-area-inset-bottom));
+  position: fixed;
+  right: 0;
+}
+
+.composer-input {
+  background: #f8f6ff;
+  border-radius: 999rpx;
+  flex: 1;
+  font-size: 28rpx;
+  padding: 22rpx 28rpx;
+}
+
+.send-button {
+  background: #7b61ff;
+  border-radius: 999rpx;
+  color: #fff;
+  font-size: 26rpx;
+  font-weight: 800;
+  margin: 0;
+  width: 144rpx;
+}

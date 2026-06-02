@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/emotion/emotion",
+    "pages/map/map",
+    "pages/astro/astro",
+    "pages/advisor/advisor",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "navigationBarTitleText": "人生翻译官",
+    "navigationBarBackgroundColor": "#1F183A",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F6F2FF"
+  },
+  "tabBar": {
+    "color": "#8D86A8",
+    "selectedColor": "#7B61FF",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/emotion/emotion", "text": "情绪" },
+      { "pagePath": "pages/map/map", "text": "地图" },
+      { "pagePath": "pages/advisor/advisor", "text": "顾问" },
+      { "pagePath": "pages/profile/profile", "text": "我的" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

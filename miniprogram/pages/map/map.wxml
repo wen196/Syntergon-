@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="card map-hero">
+    <view class="section-title">人生地图</view>
+    <view class="muted">人生是一条路。你每一次选择，都会形成独特轨迹。</view>
+  </view>
+
+  <view class="road card">
+    <view wx:for="{{nodes}}" wx:key="id" class="road-node {{item.selected ? 'selected' : ''}}">
+      <view class="dot">{{index + 1}}</view>
+      <view class="node-content">
+        <view class="node-title">{{item.title}}</view>
+        <view class="node-desc">{{item.desc}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">当前岔路口</view>
+    <view class="choice-title">{{current.title}}</view>
+    <view class="muted">{{current.question}}</view>
+    <view class="choice-list">
+      <view wx:for="{{current.options}}" wx:key="value" class="choice" data-option="{{item}}" bindtap="chooseOption">
+        <view class="choice-name">{{item.label}}</view>
+        <view class="choice-result">{{item.result}}</view>
+      </view>
+    </view>
+  </view>
+</view>

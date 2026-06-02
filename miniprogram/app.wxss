@@ -1,0 +1,73 @@
+page {
+  min-height: 100vh;
+  background: #f6f2ff;
+  color: #251f3f;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+.container {
+  box-sizing: border-box;
+  padding: 32rpx;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 32rpx;
+  box-shadow: 0 16rpx 48rpx rgba(75, 57, 143, 0.12);
+  padding: 32rpx;
+  margin-bottom: 28rpx;
+}
+
+.section-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  margin-bottom: 20rpx;
+}
+
+.muted {
+  color: #8d86a8;
+  font-size: 26rpx;
+  line-height: 1.6;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #7b61ff, #c065ff);
+  border-radius: 999rpx;
+  color: #ffffff;
+  font-weight: 700;
+  margin: 24rpx 0 0;
+}
+
+.ghost-button {
+  background: #f1edff;
+  border-radius: 999rpx;
+  color: #6a55d8;
+  font-weight: 700;
+  margin: 24rpx 0 0;
+}
+
+.input,
+.textarea {
+  background: #f8f6ff;
+  border: 2rpx solid #eee8ff;
+  border-radius: 24rpx;
+  box-sizing: border-box;
+  color: #251f3f;
+  font-size: 28rpx;
+  padding: 24rpx;
+  width: 100%;
+}
+
+.textarea {
+  min-height: 180rpx;
+}
+
+.tag {
+  background: #f1edff;
+  border-radius: 999rpx;
+  color: #6a55d8;
+  display: inline-flex;
+  font-size: 24rpx;
+  margin: 8rpx 12rpx 8rpx 0;
+  padding: 12rpx 22rpx;
+}

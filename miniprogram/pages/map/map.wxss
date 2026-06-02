@@ -1,0 +1,81 @@
+.map-hero {
+  background: linear-gradient(135deg, #251f3f, #7b61ff);
+  color: #fff;
+}
+
+.map-hero .muted {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.road {
+  position: relative;
+}
+
+.road-node {
+  display: flex;
+  gap: 22rpx;
+  padding: 22rpx 0;
+  position: relative;
+}
+
+.road-node:not(:last-child)::after {
+  background: #eee8ff;
+  content: '';
+  height: 64rpx;
+  left: 24rpx;
+  position: absolute;
+  top: 76rpx;
+  width: 4rpx;
+}
+
+.dot {
+  align-items: center;
+  background: #eee8ff;
+  border-radius: 50%;
+  color: #7b61ff;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 24rpx;
+  font-weight: 800;
+  height: 52rpx;
+  justify-content: center;
+  width: 52rpx;
+}
+
+.road-node.selected .dot {
+  background: #7b61ff;
+  color: #fff;
+}
+
+.node-title,
+.choice-title {
+  font-size: 30rpx;
+  font-weight: 800;
+  margin-bottom: 8rpx;
+}
+
+.node-desc,
+.choice-result {
+  color: #8d86a8;
+  font-size: 25rpx;
+  line-height: 1.6;
+}
+
+.choice-list {
+  margin-top: 24rpx;
+}
+
+.choice {
+  background: #f8f6ff;
+  border: 2rpx solid #eee8ff;
+  border-radius: 28rpx;
+  margin-bottom: 18rpx;
+  padding: 24rpx;
+}
+
+.choice-name {
+  color: #251f3f;
+  font-size: 30rpx;
+  font-weight: 800;
+  margin-bottom: 8rpx;
+}
